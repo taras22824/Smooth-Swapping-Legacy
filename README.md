@@ -15,3 +15,5 @@ This lightweight client-side mod replaces instant item teleports in your invento
 
 ### 🙏 Credits:
 * Based on the original **Smooth Swapping** mod for modern Minecraft versions.
+
+Co-authored-by: Claude <noreply@anthropic.com>
